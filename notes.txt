@@ -1,0 +1,86 @@
+ORM[Object-Relational Mapping]
+---------------------------------
+>What is Django ORM?
+-Django ORM lets you interact with your database using Python 
+classes and methods instead of SQL queries.You define models 
+(Python classes) that map to database tables
+
+key concepts
+------------
+models:
+        -simply python classes
+        -it represents a data structure/table in server
+        -it will be a child of model base classes
+        -it's attributes represents table fields
+        -Uses make migrations and migrate command to 
+        generate table using a model class  
+
+ORM/Queries/Methods :-
+        -create() - insert Querty
+        -get()    - select a specific row
+        -filter() - select rows based om comditions
+        -all()    - select*  
+        -update() - update 
+        -delete() - delete 
+        -count()
+        -limit()
+        etc
+
+
+ModelClass.objects.ormQuery()
+
+comparison Operators
+--------------
+= -> __eq
+> -> __gt
+< -> __lt
+>= -> __gte
+<= -> __lte
+
+
+=> DJANGO SHELL
+-----------------
+-orm provides an inbuilt shell interface
+-to activate shell: py manage.py shell
+
+
+
+URL ANATOMY
+------------
+https://www.carsinvasion.com/wp-content/uploads/2015/04/2015-Subaru-BRZ-STI-Performance-Concept-01.jpg
+
+let the above url gets classified into several parts 
+
+1)protocol:-https
+
+2)Domain:- www.carsinvasion.com
+
+3)path:-/wp-content/uploads/2015/04/2015-Subaru-BRZ-STI-
+        Performance
+
+4)Query parameter:- -Concept-01.jpg
+
+model-works
+==============
+1)title
+2)discription
+3)laste-date
+4)status
+
+
+Django-forms
+---------------------
+is_valid():-clean()
+
+
+djangoo Modelforms (refer it)
+-------------------
+
+static files
+
+
+
+CSRF TOKEN
+---------------
+cross site request forgery
+refer csrf attack

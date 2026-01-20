@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block base %}
+
+    <h1 class="d-flex justify-content-center" style="font-family: Arial, Helvetica, sans-serif;">Report form</h1>
+
+        <form action="" method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            <table class="table bg-dark" class="d-flex justify-content-center">
+                {{form.as_table}}
+            </table><div class="d-flex justify-content-center">
+            <button class="btn btn-dark rounded-5">Submit</button>
+             <a href="{% url 'empdash' %}" class="btn btn-light rounded-5">go back</a>
+            </div>
+        </form>
+
+{% endblock base %}
